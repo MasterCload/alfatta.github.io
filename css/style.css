@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+
+    background-color: #FF9D9D;
+    background-image: 
+        radial-gradient(at 0% 0%, hsla(353,100%,81%,1) 0px, transparent 50%),
+        radial-gradient(at 50% 0%, hsla(17,100%,83%,1) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, hsla(69,100%,89%,1) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, hsla(343,100%,76%,1) 0px, transparent 50%),
+        radial-gradient(at 0% 100%, hsla(192,100%,82%,1) 0px, transparent 50%);
+    background-attachment: fixed;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 50px 20px;
+}
+
+
+.conteiner {
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 35px 25px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.profile-img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid rgba(255, 255, 255, 0.6); 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.nama {
+    font-size: 22px;
+    color: #2c2c2c;
+    font-weight: 700;
+    margin-bottom: 30px;
+    letter-spacing: 0.5px;
+}
+
+.links .link-btn {
+    display: block;
+    background-color: #FFC5AA;
+    color: #4A3728;
+    text-decoration: none;
+    padding: 14px;
+    margin-bottom: 14px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+    
+    transition: all 0.25s ease-in-out; 
+}
+
+
+.links .link-btn:hover {
+    background-color: #EEF8CD; 
+    color: #4A5320;           
+    transform: translateY(-3px); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+.links .link-btn:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+.links .link-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+.logo-png {
+    width: 20px;       
+    height: 20px;      
+    object-fit: contain; 
+    flex-shrink: 0; 
+}
